@@ -1,5 +1,7 @@
 
 # EXPERIMENT 4: ASSET-ORIENTED RISK ASSESSMENT OF AWS S3 STORAGE
+# DEVELOPED BY: JEEVITHA K
+# REGISTER NUMBER: 212225040149
 
 ## 1. AIM
 
@@ -32,33 +34,40 @@ Amazon Simple Storage Service (Amazon S3) is an object storage service used to s
 
 ## 5. AWS CONFIGURATION SCREENSHOTS
 
-### Figure 1: S3 Bucket Objects
+### S3 Bucket Objects
 
-![Figure 1](screenshots/01-s3-objects.png)
+<img width="1917" height="1017" alt="Screenshot 2026-12-03 095019" src="https://github.com/user-attachments/assets/90848cbe-0213-4c27-a85f-dcd5fbeab4dd" />
 
-### Figure 2: Bucket Overview and Versioning
 
-![Figure 2](screenshots/02-bucket-overview-and-versioning.png)
+### Bucket Overview and Versioning
 
-### Figure 3: Default Encryption
+<img width="1917" height="1020" alt="Screenshot 2026-12-03 095043" src="https://github.com/user-attachments/assets/660164d2-2de8-469d-a090-d25eb0b95a5e" />
 
-![Figure 3](screenshots/03-default-encryption.png)
 
-### Figure 4: Block Public Access
+### Default Encryption
 
-![Figure 4](screenshots/04-block-public-access.png)
+<img width="938" height="403" alt="Screenshot 2026-12-03 095221" src="https://github.com/user-attachments/assets/f3a51c6a-8fde-4835-82e6-a6a2718b1135" />
 
-### Figure 5: Bucket Policy
 
-![Figure 5](screenshots/05-bucket-policy.png)
+### Block Public Access
 
-### Figure 6: Object Ownership and ACLs
+<img width="943" height="377" alt="Screenshot 2026-12-03 095342" src="https://github.com/user-attachments/assets/f64fd4c9-2c7b-419b-999a-b072dc87c8b4" />
 
-![Figure 6](screenshots/06-object-ownership.png)
 
-### Figure 7: Server Access Logging
+### Bucket Policy
 
-![Figure 7](screenshots/07-server-access-logging.png)
+<img width="926" height="426" alt="Screenshot 2026-12-03 095423" src="https://github.com/user-attachments/assets/de3f5e53-8c86-4af8-b987-ee19c438d487" />
+
+
+### Object Ownership and ACLs
+
+<img width="960" height="742" alt="Screenshot 2026-12-03 095539" src="https://github.com/user-attachments/assets/2f949d12-5256-49b1-882b-ae33d13ec3e6" />
+
+
+### Server Access Logging
+
+<img width="953" height="642" alt="Screenshot 2026-12-03 095639" src="https://github.com/user-attachments/assets/8cb4d90f-871d-4994-ac38-2fa1e3f229c5" />
+
 
 ## 6. SECURITY CONFIGURATION ASSESSMENT
 
@@ -110,6 +119,5 @@ Note: These scores are preliminary qualitative estimates, not measured probabili
 
 The asset-oriented risk assessment of the Amazon S3 bucket jeevithak-cloud-storage-001 was completed. Four stored objects and the bucket's security settings were examined. Block Public Access and SSE-S3 encryption were enabled, while bucket versioning and server access logging were disabled. The main improvement areas identified were enabling versioning where recovery is required and configuring suitable access logging. Recommended mitigation measures were documented.
 
----
 
-**END OF EXPERIMENT 4**
+
